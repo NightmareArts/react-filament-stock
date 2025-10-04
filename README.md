@@ -1,70 +1,102 @@
-# Getting Started with Create React App
+# 🧵 React Filament Stock
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Aplicación web SPA para la gestión de stock de filamentos de impresión 3D**, desarrollada con **React**, **Firebase Firestore**, **React-Bootstrap** y **React Hook Form**.  
+Permite realizar operaciones **CRUD** completas: crear, listar, editar y eliminar filamentos, con filtrado por tipo de material, búsqueda por nombre/marca y scroll infinito para cargar datos.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Características principales
 
-### `npm start`
+- 🌐 **SPA** con ruteo dinámico (`react-router-dom`)
+- 🧾 **CRUD completo** sobre Firebase Firestore
+- 🧩 **Formulario con validaciones** (`react-hook-form`)
+- 🎛️ **Filtros y ordenamiento** por tipo y peso restante
+- ♾️ **Scroll infinito real** (sin paginador)
+- 🌗 **Modo claro / oscuro** con persistencia local
+- ⚙️ **Toasts y modales** de confirmación y feedback
+- 📱 **Diseño responsivo** (Bootstrap + CSS personalizado)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🧰 Tecnologías utilizadas
 
-### `npm test`
+| Herramienta | Uso principal |
+|--------------|---------------|
+| React 18 | Framework base |
+| Firebase Firestore | Base de datos NoSQL |
+| React Router DOM | Navegación y rutas |
+| React Hook Form | Formularios con validación |
+| React Bootstrap | Componentes y layout |
+| Bootstrap | Estilos base |
+| CSS propio | Personalización visual |
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🧩 Estructura del proyecto
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+src/
+api/
+firestore.js
+components/
+NavbarApp.jsx
+FooterApp.jsx
+ItemCard.jsx
+DeleteModal.jsx
+SaveModal.jsx
+ToastStack.jsx
+ThemeToggle.jsx
+FiltersBar.jsx
+hooks/
+useInfiniteScroll.js
+pages/
+ListPage.jsx
+DetailPage.jsx
+CreatePage.jsx
+EditPage.jsx
+NotFound.jsx
+App.jsx
+router.jsx
+styles.css
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📦 Instalación local
 
-### `npm run eject`
+1. Clonar el repositorio:
+   ```bash
+   git clone https://github.com/<tu-usuario>/react-filament-stock.git
+   cd react-filament-stock
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+2. Instalar dependencias:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+npm install
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. Crear archivo .env con tus credenciales Firebase:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+REACT_APP_FIREBASE_API_KEY=...
+REACT_APP_FIREBASE_AUTH_DOMAIN=...
+REACT_APP_FIREBASE_PROJECT_ID=...
+REACT_APP_FIREBASE_STORAGE_BUCKET=...
+REACT_APP_FIREBASE_MESSAGING_SENDER_ID=...
+REACT_APP_FIREBASE_APP_ID=...
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+4. Ejecutar en desarrollo:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+npm start
 
-### Code Splitting
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Abre http://localhost:3000
 
-### Analyzing the Bundle Size
+☁️ Deploy
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+La aplicación está desplegada en Vercel y conectada a GitHub.
+Accedé al proyecto en producción desde:
 
-### Making a Progressive Web App
+👉 https://react-filament-stock.vercel.app
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+👨‍💻 Autor
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Desarrollado por Emiliano Daniel Guerrero
+Universidad Siglo 21 — Proyecto Final React SPA
+📅 Octubre 2025
